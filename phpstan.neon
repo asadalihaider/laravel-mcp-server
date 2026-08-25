@@ -1,0 +1,17 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    # Level 6 is the highest level that is honest for a Laravel application without
+    # littering the code with ignores: it requires type hints on everything and
+    # catches missing iterable value types, while tolerating the framework's
+    # magic (facades, query-builder chains) that Larastan models but cannot prove.
+    level: 6
+
+    paths:
+        - app
+        - database
+        - routes
+        - config
+
+    treatPhpDocTypesAsCertain: false
