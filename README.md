@@ -1,5 +1,7 @@
 # laravel-mcp-server
 
+[![CI](https://github.com/asadalihaider/laravel-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/asadalihaider/laravel-mcp-server/actions/workflows/ci.yml)
+
 A **Model Context Protocol** server for a Laravel e-commerce store, exposing a marine
 engine spare-parts catalog — products, stock, customers and orders — to any MCP client.
 
@@ -229,7 +231,7 @@ ISO-8601 out.
 Requires PHP 8.2+ (developed on 8.4) with `pdo_sqlite`, and Composer 2.
 
 ```bash
-git clone <your-fork> laravel-mcp-server
+git clone https://github.com/asadalihaider/laravel-mcp-server.git
 cd laravel-mcp-server
 
 composer install
